@@ -1,8 +1,9 @@
 # One-Ride 4h — cbBTC scalp race bot
 
-[![Competition](https://img.shields.io/badge/make.fun-btc--race--4h--20261201--1000-blue)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/mitakripto/one-ride-4h-bot/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/mitakripto/one-ride-4h-bot/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Runtime](https://img.shields.io/badge/runtime-Node%2022-orange)](https://nodejs.org)
 
 A patient trading bot for the make.fun **BTC scalp race on 1-minute bars**
 (btc-race-4h-20261201-1000): $1,000 of paper money, cbBTC against USDC,
